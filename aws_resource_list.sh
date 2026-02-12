@@ -11,9 +11,6 @@
 ################################    
 
 
-set -x # debug mode 
-set -o # pipefail
-set -e # exit on error
 
 #check if the correct number of arguments is provided
 if [ "$#" -ne 2 ]; then
